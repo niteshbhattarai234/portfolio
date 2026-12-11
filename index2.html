@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHATTARAI NITESH's Page</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f5f7fa;
+}
+
+h1 {
+    text-align: center;
+    color: #24527a;
+    animation: fadeIn 2s ease;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #24527a;
+    transition: 0.4s;
+}
+
+ul li a:hover {
+    color: orange;
+    font-size: 20px;
+}
+
+.doc-list {
+    text-align: left;
+    max-width: 500px;
+    margin: 10px 0;
+}
+
+.doc-list li {
+    display: block;
+    margin: 10px 0;
+}
+
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2, h3, h4 {
+    color: #24527a;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BHATTARAI NITESH'S PAGE</h1>
+
+<ul>
+    <li><a href="index.html">プロフィール  PROFILE</a></li>
+    <li><a href="index2.html">ポートフォーリオ  PORTFOLIO</a></li>
+</ul>
+
+<hr>
+
+<div class="reveal">
+    <h2>ポートフォーリオ  PORTFOLIO</h2>
+</div>
+
+<hr>
+
+<div class="reveal">
+    <div class="cad-section">
+        <h3>CADの授業で作成した設計図</h3>
+
+        <h4>CADで作成した、さな建物と川（または道）、そして人の配置を表したレイアウト図 Practice A</h4>
+        <img src="cad55.jpg" alt="CADの授業で作成した設計図 Practice A">
+
+        <h4>CAD図面は、切妻屋根を持つL字型の建物を、2Dの投影図と3Dのアイソメ図で表現したもの Practice B</h4>
+        <img src="cad1.jpg" alt="CADの授業で作成した設計図 Practice B">
+
+        <h4>CADの「レタリング（文字作図）練習」の図 Practice C</h4>
+        <img src="cad88.jpg" alt="CADの授業で作成した設計図 Practice C">
+    </div>
+</div>
+
+<hr>
+
+<div class="reveal">
+    
+    <h4>曲線階段の立体図と平面図・立面図をCADで作成した設計図 Practice D</h4>
+    <img src="cad44.jpg" alt="CADの授業で作成した設計図 Practice D">
+
+    <h4>3D CADを使用して作成した、4階建て建物のアイソメ図 Practice E</h4>
+    <img src="cad66.jpg" alt="CADの授業で作成した設計図 Practice E">
+
+    <h4>CADの授業で作成した建築の平面図 Practice F</h4>
+    <img src="cad33.jpg" alt="CADの授業で作成した設計図 Practice F">
+</div>
+
+<hr>
+
+<div class="reveal">
+    <h4>CADで作図した「曲線階段/廻り階段の平面図」 Practice G</h4>
+    <img src="cad12.jpg" alt="CADの授業で作成した設計図 Practice G">
+
+    <h4>建築CAD演習：通り芯・寸法・円弧の作図 Practice H</h4>
+    <img src="cad21.jpg" alt="CADの授業で作成した設計図 Practice H">
+
+    <h4>建築平面図：段差壁および片開きドアの詳細 Practice I</h4>
+    <img src="cad1234.jpg" alt="CADの授業で作成した設計図 Practice I">
+
+    <h4>Pythonで作成したプログラム</h3>
+    <img src="calpython.png" alt="Pythonプログラム">
+
+    <h4>EXCEL 学校の図</h4>
+    <img src="cadexcel.png" alt="学校の図E">
+</div>
+
+<hr>
+
+<div class="reveal">
+    <h3>資料・ドキュメント (Documents)</h3>
+    <ul class="doc-list">
+        <li><a href="resume.pdf" target="_blank">📄 履歴書 (Resume PDF)</a></li>
+        <li><a href="cad1.pdf" target="_blank">📐 CAD設計資料 (PDF)</a></li>
+        <li><a href="python1.pdf" target="_blank">🐍 Pythonコード (calpython.py)</a></li>
+    </ul>
+</div>
+
+<hr>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+    reveals.forEach(function(element) {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            element.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+</body>
+</html>
